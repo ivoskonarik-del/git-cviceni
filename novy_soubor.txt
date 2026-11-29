@@ -1,0 +1,2 @@
+Git si pamatuje každou změnu, takže se dá kdykoli vrátit zpět.
+Větve umožňují zkoušet nové věci bez rizika, že se rozbije hlavní verze.
