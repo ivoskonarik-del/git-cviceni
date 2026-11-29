@@ -1,0 +1,2 @@
+Tohle je moje první poznámka v Gitu.
+Repozitář vznikl jako cvičení k předmětu o verzovacích systémech.
